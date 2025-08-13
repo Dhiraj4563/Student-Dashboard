@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - Login/Signup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+
+    <div class="login-container">
+        <h1>Student Dashboard</h1>
+
+        <!-- Tab Buttons -->
+        <div class="tab-buttons">
+            <button onclick="showForm('login')" id="login-tab" class="active">Login</button>
+            <button onclick="showForm('signup')" id="signup-tab">Sign Up</button>
+        </div>
+
+        <!-- Login Form -->
+        <div id="login-form" class="form-section">
+            <input type="text" id="login-username" placeholder="Enter Username">
+            <input type="password" id="login-password" placeholder="Enter Password">
+            <select id="login-role">
+                <option value="student">Student</option>
+                <option value="teacher">Teacher</option>
+            </select>
+            <button onclick="login()">Login</button>
+            <p id="login-message"></p>
+        </div>
+
+        <!-- Signup Form -->
+        <div id="signup-form" class="form-section" style="display: none;">
+            <input type="text" id="signup-username" placeholder="Choose Username">
+            <input type="password" id="signup-password" placeholder="Choose Password">
+            <input type="password" id="signup-confirm-password" placeholder="Confirm Password">
+            <select id="signup-role">
+                <option value="student">Student</option>
+                <option value="teacher">Teacher</option>
+            </select>
+            <button onclick="signup()">Sign Up</button>
+            <p id="signup-message"></p>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>

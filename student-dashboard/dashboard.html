@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>Welcome, <span id="studentName"></span></h2>
+        <input type="text" id="searchBar" placeholder="Search...">
+        <button id="darkModeToggle">🌙</button>
+        <button onclick="logout()">Logout</button>
+    </header>
+
+    <div class="dashboard">
+        <section class="card announcements">
+            <h3>📢 Announcements</h3>
+            <ul id="announcementsList"></ul>
+            <div id="addAnnouncementSection" style="display:none;">
+                <input type="text" id="newAnnouncement" placeholder="New announcement">
+                <button onclick="addAnnouncement()">Add</button>
+            </div>
+        </section>
+
+        <section class="card assignments">
+            <h3>📝 Assignments</h3>
+            <ul id="assignmentsList"></ul>
+        </section>
+
+        <section class="card grades">
+            <h3>📊 Performance</h3>
+            <canvas id="performanceChart"></canvas>
+        </section>
+    </div>
+
+<script src="chart.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
